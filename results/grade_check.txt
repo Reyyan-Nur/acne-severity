@@ -1,0 +1,37 @@
+﻿20 txt dosyası bulundu. İlk dosyanın ilk 3 satırı:
+    levle0_451.jpg  0  2
+    levle0_498.jpg  0  1
+    levle0_485.jpg  0  3
+
+UYARI: 964 görüntü farklı dosyalarda farklı değerlerle geçiyor.
+
+Toplam görüntü: 1457
+txt sayısından hesaplanan derece = uzman derecesi: 1457/1457 (%100.00)
+
+Derece bazında örtüşme:
+  0 (hafif): 513/513 (%100.00)
+  1 (orta): 633/633 (%100.00)
+  2 (şiddetli): 182/182 (%100.00)
+  3 (çok şiddetli): 129/129 (%100.00)
+
+Karışıklık matrisi (txt sayısı):
+  (satır = uzman derecesi, sütun = sayıdan hesaplanan derece)
+                0      1      2      3
+  uzman 0    513      0      0      0
+  uzman 1      0    633      0      0
+  uzman 2      0      0    182      0
+  uzman 3      0      0      0    129
+
+XML etiketi bulunan görüntü: 1457
+  XML kutu sayısı = txt sayısı: 1350/1457 (%92.66)
+  XML kutu sayısından hesaplanan derece = uzman derecesi: 1457/1457 (%100.00)
+
+Karışıklık matrisi (XML kutu sayısı):
+  (satır = uzman derecesi, sütun = sayıdan hesaplanan derece)
+                0      1      2      3
+  uzman 0    513      0      0      0
+  uzman 1      0    633      0      0
+  uzman 2      0      0    182      0
+  uzman 3      0      0      0    129
+
+Uyuşmayan 107 görüntü 'results/grade_check_uyusmayanlar.csv' dosyasına yazıldı.
