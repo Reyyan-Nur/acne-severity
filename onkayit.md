@@ -25,9 +25,9 @@ Bu dosya test sonuçları görülmeden yazılmıştır; tarihi commit geçmişin
 ## Zorlu koşul alt grupları
 - Küçük lezyonlu görüntü: kutu alanlarının görüntü alanına oranının ortancası, eğitim kümesindeki görüntülerin alt %25 değerinin altında.
 - Yoğun lezyonlu görüntü: XML kutu sayısı, eğitim kümesindeki görüntülerin üst %25 değerinin üstünde.
-- Sayısal eşikler eğitim kümesinden hesaplanıp test değerlendirmesinden önce buraya eklenecek:
-  - küçük eşiği: ___
-  - yoğun eşiği: ___
+- Sayısal eşikler eğitim kümesinden hesaplanıp test değerlendirmesinden önce eklendi:
+  - küçük eşiği: 0,001379 (görüntünün ortanca kutu alanı / görüntü alanı < 0,001379)
+  - yoğun eşiği: 13 (XML kutu sayısı > 13)
 
 ## Train–test çakışması
 - Benzerlik taramasında eğitim görüntüsüyle çakışan test görüntüleri çıkarılarak test metrikleri yeniden hesaplanır; iki sonuç yan yana raporlanır.
@@ -38,3 +38,9 @@ Bu dosya test sonuçları görülmeden yazılmıştır; tarihi commit geçmişin
 ## Tıbbi İstatistik
 - Bland–Altman, Lin CCC, kappa için bootstrap %95 GA (2.000 tekrar).
 - D3 ve H1 karşılaştırması: mutlak sayım hatası için Wilcoxon, derece doğru/yanlış için McNemar. α = 0,05.
+
+## Benzerlik taraması (yapıldı, test değerlendirmesinden önce)
+- DINOv2-small gömmeleri, kosinüs benzerliği >= 0,965 olan görüntüler aynı kişi kabul edildi (eşik: en benzer 200 çiftin görsel incelemesi).
+- 38 birebir kopya çifti (md5 ile doğrulandı); 12'si train–test arasında. 27 çiftte kutu sayısı, 8 çiftte derece farklı.
+- Test kümesinde trainval ile çakışan görüntü: 32 (12'si birebir kopya). Çakışma analizi bu 32 görüntü çıkarılarak yapılır.
+- Kopya çiftlerinde etiket sayısı farkı ortalama 3,08 (ortanca 2); model MAE'si bununla kıyaslanacak.
