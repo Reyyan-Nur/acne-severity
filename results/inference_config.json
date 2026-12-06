@@ -1,0 +1,28 @@
+{
+  "ultralytics": "8.4.227",
+  "secim_kurali": "val MAE minimum, esik 0.05-0.80 adim 0.01, esitlikte kucuk esik",
+  "sabit_esik": 0.25,
+  "D2_sabit_esik_iou": 0.7,
+  "max_det": 300,
+  "E1": {
+    "agirlik": "runs/E1_yolo26s_640/weights/best.pt",
+    "imgsz": 640,
+    "secilen_esik": 0.12,
+    "nms_iou": "yok",
+    "val_mae": 3.886
+  },
+  "E2": {
+    "agirlik": "runs/E2_yolo12s_640/weights/best.pt",
+    "imgsz": 640,
+    "secilen_esik": 0.11,
+    "nms_iou": "0.5",
+    "val_mae": 3.629
+  },
+  "E3": {
+    "agirlik": "runs/E3_yolo26s_1024/weights/best.pt",
+    "imgsz": 1024,
+    "secilen_esik": 0.13,
+    "nms_iou": "yok",
+    "val_mae": 3.93
+  }
+}
