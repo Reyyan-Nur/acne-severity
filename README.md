@@ -24,7 +24,7 @@ YOLO tabanlı bir modelle yüz fotoğraflarındaki akne lezyonları tespit edili
 | `notebooks/02_egitim.ipynb` | E1 YOLO26s 640 px, E2 YOLO12s 640 px, E3 YOLO26s 1024 px eğitimleri (Kaggle, Tesla T4) |
 | `notebooks/03_degerlendirme.ipynb` | Doğrulama kümesinde eşik seçimi, test mAP, sayım/derece tabloları, alt gruplar, hata analizi, verimlilik |
 | `analysis/analiz.py` | BM492 istatistik analizleri (Bland-Altman, CCC, kappa, ROC-AUC, Wilcoxon, McNemar, bootstrap GA) |
-| `results/` | Tüm sonuç tabloları ve şekilleri; `runs/` eğitim kayıtları, `hatalar/` hata analizi görselleri, `hata_analizi.csv` |
+| `results/` | Tüm sonuç tabloları ve şekilleri; `hatalar/` hata analizi görselleri, `hata_analizi.csv`. Eğitim kayıtları (`runs/`) ve model ağırlıkları boyut nedeniyle depoya eklenmemiştir. |
 | `env/` | Ortam bilgileri (Ultralytics 8.4.227, PyTorch, GPU), paket listesi, ağırlık ve veri hash değerleri |
 
 ## Yeniden üretme

@@ -138,8 +138,7 @@ sonuc["insan"] = dict(n_cift=len(kopya), ort_fark=r(hf.mean()), ortanca=float(hf
                       CCC=r(ccc(kopya.a_sayi, kopya.b_sayi)),
                       derece_uyumu=r((kopya.a_derece == kopya.b_derece).mean()))
 
-(CIKTI / "istatistik_sonuclari.json").write_text(json.dumps(sonuc, indent=2, ensure_ascii=False))
-
+(CIKTI / "istatistik_sonuclari.json").write_text(json.dumps(sonuc, indent=2, ensure_ascii=False), encoding="utf-8")
 # şekiller 
 plt.rcParams.update({"font.size": 10})
 g, p = d3.gercek_sayi.values, d3.tahmin_sayi.values

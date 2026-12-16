@@ -10,8 +10,8 @@
       "lezyon_max": 65,
       "Hafif": 330,
       "Orta": 408,
-      "Þiddetli": 116,
-      "Çok þiddetli": 82
+      "Åžiddetli": 116,
+      "Ã‡ok ÅŸiddetli": 82
     },
     {
       "kume": "val",
@@ -23,8 +23,8 @@
       "lezyon_max": 65,
       "Hafif": 80,
       "Orta": 98,
-      "Þiddetli": 30,
-      "Çok þiddetli": 21
+      "Åžiddetli": 30,
+      "Ã‡ok ÅŸiddetli": 21
     },
     {
       "kume": "test",
@@ -36,8 +36,8 @@
       "lezyon_max": 65,
       "Hafif": 103,
       "Orta": 127,
-      "Þiddetli": 36,
-      "Çok þiddetli": 26
+      "Åžiddetli": 36,
+      "Ã‡ok ÅŸiddetli": 26
     }
   ],
   "kume_denge": {
@@ -284,13 +284,13 @@
       "f1-score": 0.787,
       "support": 127.0
     },
-    "Þiddetli": {
+    "Åžiddetli": {
       "precision": 0.59,
       "recall": 0.639,
       "f1-score": 0.613,
       "support": 36.0
     },
-    "Çok þiddetli": {
+    "Ã‡ok ÅŸiddetli": {
       "precision": 0.929,
       "recall": 0.5,
       "f1-score": 0.65,
@@ -323,7 +323,7 @@
       "yalniz_b_dogru": 24,
       "mcnemar_p": 0.883
     },
-    "D3_vs_A2 (eþik)": {
+    "D3_vs_A2 (eÅŸik)": {
       "MAE_a": 3.623,
       "MAE_b": 7.589,
       "wilcoxon_W": 5999.0,
@@ -334,7 +334,7 @@
       "yalniz_b_dogru": 18,
       "mcnemar_p": 0.0
     },
-    "D3_vs_A1 (çözünürlük)": {
+    "D3_vs_A1 (Ã§Ã¶zÃ¼nÃ¼rlÃ¼k)": {
       "MAE_a": 3.623,
       "MAE_b": 3.555,
       "wilcoxon_W": 9179.0,
