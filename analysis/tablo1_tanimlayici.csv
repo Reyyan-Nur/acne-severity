@@ -1,0 +1,4 @@
+kume,n,lezyon_ortanca,Q1,Q3,lezyon_min,lezyon_max,Hafif,Orta,Şiddetli,Çok şiddetli
+train,936,7.0,3.0,13.25,1,65,330,408,116,82
+val,229,7.0,2.0,14.0,1,65,80,98,30,21
+test,292,7.0,2.75,13.0,1,65,103,127,36,26
