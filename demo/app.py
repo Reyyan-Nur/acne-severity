@@ -1,3 +1,4 @@
+import tempfile
 from pathlib import Path
 
 import gradio as gr
@@ -24,9 +25,12 @@ def hayashi(n):
 def analiz(goruntu):
     goruntu = goruntu.convert("RGB")
     goruntu.thumbnail((1024, 1024), Image.LANCZOS)  # eğitimdeki ön işlemin aynısı
-    r = model.predict(goruntu, imgsz=1024, conf=ESIK, max_det=300, verbose=False)[0]
+    with tempfile.TemporaryDirectory() as klasor:
+        yol = Path(klasor) / "girdi.jpg"
+        goruntu.save(yol, quality=95)  # değerlendirmedeki gibi jpeg olarak kaydet
+        r = model.predict(str(yol), imgsz=1024, conf=ESIK, max_det=300, verbose=False)[0]
     n = len(r.boxes)
-    cizili = Image.fromarray(r.plot(labels=False, conf=False)[..., ::-1])  # BGR -> RGB
+    cizili = Image.fromarray(r.plot(labels=False, conf=False)[..., ::-1])  # bgr -> rgb
     return cizili, f"{n} lezyon", DERECELER[hayashi(n)]
 
 
@@ -41,6 +45,7 @@ demo = gr.Interface(
     title="Akne lezyonu tespiti, sayımı ve şiddet derecelendirmesi",
     description="YOLO26s, 1024 px, güven eşiği 0,13 (doğrulama kümesinde seçildi). "
                 "Araştırma prototipidir, tıbbi tanı aracı değildir.",
+    flagging_mode="never",
 )
 
 if __name__ == "__main__":
