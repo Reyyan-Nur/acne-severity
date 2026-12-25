@@ -1,0 +1,10 @@
+# yerel çalıştırma (demo, istatistik analizi), python 3.14.3; eğitim ortamının tam listesi: requirements_kaggle.txt
+ultralytics==8.4.227
+gradio==6.34.0
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pillow==12.2.0

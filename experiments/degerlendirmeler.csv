@@ -1,0 +1,7 @@
+satir,aciklama,model,esik,nms_iou,esik_kaynagi,MAE,RMSE,ort_fark,derece_dogruluk,kappa,sifir_sayim,MAE_cakismasiz,test_n
+D1,Temel,E1,0.25,0.5,sabit,7.473,14.065,-7.281,0.531,0.498,20,7.958,292
+D2,Alternatif,E2,0.25,0.7,sabit,9.089,16.36,-8.986,0.442,0.332,47,9.642,292
+D3,Iyilestirme (ana),E3,0.13,0.5,val,3.623,6.819,-0.363,0.771,0.843,7,3.627,292
+A1,Ablation 1: 640 px,E1,0.12,0.5,val,3.555,6.632,0.151,0.774,0.845,10,3.596,292
+A2,Ablation 2: hazir esik,E3,0.25,0.5,sabit,7.589,14.18,-7.349,0.524,0.493,21,8.058,292
+H1,Esit esik protokolu (YOLO12s),E2,0.11,0.5,val,3.788,6.566,0.151,0.777,0.857,9,3.75,292

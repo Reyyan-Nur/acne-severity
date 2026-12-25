@@ -227,3 +227,6 @@ runs/
 *.pt
 *.zip
 !env/
+
+!weights/*.pt
+.gradio/

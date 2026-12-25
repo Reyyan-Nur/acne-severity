@@ -3,4 +3,4 @@ Kaggle'a yüklenen zip'in hash'i aşağıda
 
 Algorithm : SHA256
 Hash      : 0E3E0FDFD75510F5EC2501C6A98F4AAEE18CDD290B51EDDE58BA8EB545362BFA
-Path      : C:\Users\reyyn\projeler\acne-severity\acne04.zip
+Path      : acne04.zip

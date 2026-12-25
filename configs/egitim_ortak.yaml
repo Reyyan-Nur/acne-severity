@@ -1,0 +1,20 @@
+# uc egitimde (E1, E2, E3) ortak ayarlar; tam liste experiments/*/args.yaml
+on_egitim: COCO (Ultralytics yolo26s.pt / yolo12s.pt, sha256: environment/weights_sha256.txt)
+epochs: 100
+patience: 100            # erken durdurma fiilen kapali
+batch: 16
+optimizer: auto          # loglara gore AdamW, lr0=0.002, momentum=0.9
+weight_decay: 0.0005
+warmup_epochs: 3
+lrf: 0.01                # dogrusal ogrenme orani azalmasi
+close_mosaic: 10         # son 10 epoch mosaic kapali
+amp: true
+seed: 0
+deterministic: true
+augment: {hsv_h: 0.015, hsv_s: 0.7, hsv_v: 0.4, translate: 0.1, scale: 0.5, fliplr: 0.5, mosaic: 1.0}
+model_secimi: best.pt = dogrulama fitness (0.1*mAP50 + 0.9*mAP50-95) en yuksek epoch
+farklar:
+  E1: {model: yolo26s.pt, imgsz: 640}
+  E2: {model: yolo12s.pt, imgsz: 640}
+  E3: {model: yolo26s.pt, imgsz: 1024}
+gorev: tek sinif (acne), on isleme: goruntuler uzun kenar 1024 px olacak sekilde onceden kucultuldu

@@ -1,0 +1,11 @@
+{
+  "ultralytics": "8.4.227",
+  "esik_secim_kurali": "yalnizca dogrulama kumesi; esik 0.05-0.80 adim 0.01; dogrulama sayim MAE minimum; esitlikte kucuk esik",
+  "sabit_esik": 0.25,
+  "max_det": 300,
+  "on_isleme": "uzun kenar 1024 px (LANCZOS), jpeg kalite 95",
+  "nms_notu": "YOLO26 icin nms=None (varsayilan): one-to-many basligi + NMS, tahmin IoU varsayilani 0.5 (Ultralytics >= 8.4.208). Dondurulan dosyada (results/inference_config.json) YOLO26 icin 'yok' yazilmisti; kullanilan surumde varsayilan NMS'li oldugu sonradan belirlendi.",
+  "E1": {"model": "YOLO26s", "agirlik": "weights/best_E1.pt", "imgsz": 640,  "secilen_esik": 0.12, "nms_iou": 0.5, "val_mae": 3.886},
+  "E2": {"model": "YOLO12s", "agirlik": "weights/best_E2.pt", "imgsz": 640,  "secilen_esik": 0.11, "nms_iou": 0.5, "val_mae": 3.629, "D2_sabit_esik_nms_iou": 0.7},
+  "E3": {"model": "YOLO26s", "agirlik": "weights/best_E3.pt", "imgsz": 1024, "secilen_esik": 0.13, "nms_iou": 0.5, "val_mae": 3.930}
+}
